@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Forest.unity
+    guid: f8252cc41edef27438a7e407306c81fe
+  - enabled: 1
+    path: Assets/Scenes/Dungeon.unity
+    guid: e42efbca198adc24db44371396944465
+  - enabled: 1
+    path: Assets/Scenes/Castle.unity
+    guid: 080878f6e1be8ab49b4cc6f2591636c7
+  - enabled: 1
+    path: Assets/Scenes/ClearScene.unity
+    guid: bc6751016cd22fe4590a8bf6874bbe3a
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

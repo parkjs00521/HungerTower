@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59e918fba6b0e7045949290062b33d75, type: 3}
+  m_Name: galbetang
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemType: 1
+  value: 70
+  itemRank: 0
+  itemName: SkeletonSoup
+  icon: {fileID: -8171286175121368370, guid: 6ed08587def39ef439d9d6ce453cdf98, type: 3}
+  maxStack: 99
+  description: "\uC2DC\uC6D0\uD55C \uC2A4\uCF08\uB808\uD1A4 \uAC08\uBE44\uD0D5"

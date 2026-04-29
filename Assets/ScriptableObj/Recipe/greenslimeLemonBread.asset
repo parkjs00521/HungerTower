@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bd020ab80670d74bbd9bc5da1a7cc9d, type: 3}
+  m_Name: greenslimeLemonBread
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeData
+  ingredients:
+  - item: {fileID: 11400000, guid: ae3c95a312046434aae08dcd55cc452c, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: d0077d7f167858540b4ff3e6e028da22, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 70203b053ae0d634fbc58423d8ac1ea0, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 029f655e77f576945870fca380a76df5, type: 2}
+    amount: 2
+  resultItem: {fileID: 11400000, guid: 5dbf5ecc188c443478b4e5f1f54f9919, type: 2}
+  resultAmount: 2

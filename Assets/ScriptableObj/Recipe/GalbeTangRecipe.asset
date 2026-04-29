@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bd020ab80670d74bbd9bc5da1a7cc9d, type: 3}
+  m_Name: GalbeTangRecipe
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeData
+  ingredients:
+  - item: {fileID: 11400000, guid: 358875eb268332c478dc675f8a82af56, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 8050c2224c5ec65418174ae2749769f0, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 7e8431c610a528746bdbb771abccf6fe, type: 2}
+    amount: 1
+  resultItem: {fileID: 11400000, guid: eb3452418dfa7484992449a5b042497b, type: 2}
+  resultAmount: 2
